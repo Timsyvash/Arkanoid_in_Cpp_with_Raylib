@@ -1,0 +1,15 @@
+# Visual Studio тимчасові файли та кеш
+.vs/
+x64/
+x86/
+[D-d]ebug/
+[R-r]elease/
+packages/
+
+# Файли конфігурації користувача та збірки
+*.user
+*.aps
+*.vcxproj.user
+*.suo
+*.db
+*.opendb

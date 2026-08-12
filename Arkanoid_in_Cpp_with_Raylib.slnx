@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Arkanoid_in_Cpp_with_Raylib/Arkanoid_in_Cpp_with_Raylib.vcxproj" />
+</Solution>
